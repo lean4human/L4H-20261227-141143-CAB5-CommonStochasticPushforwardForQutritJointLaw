@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero stochastic coefficients and zero latent weights cause no division or loss of normalization. Different latent labels may map to the same output.",
+      "clause": "classical-model",
+      "conclusion": "Reordering the finite sums makes total output mass equal to the latent mass, and every summand is nonnegative. The pointwise matrix equality is the same finite sum.",
+      "definitions": "Expanding the two matrix products gives the ordered double sum of the first stochastic factor, the corresponding latent probability, and the second stochastic factor, with exactly the source transpose convention.",
+      "dependencies": "Only finite distributivity, matrix multiplication and the unit normalization are used. No geometric assumption or quantum measurement is needed for the classical pushforward itself.",
+      "hypotheses": "Each latent entry is nonnegative, their sum is one, and each column of S sums to one. The source normalization is stated explicitly in the preceding classical setup.",
+      "nonvacuity": "The identity embedding of three labels into five and any one-point latent law give admissible inputs, so the stochastic normalization has concrete cases.",
+      "quantifiers": "The source uses two ordered three-valued latent labels and five outputs on each side. The target quantifies the same map twice and every output pair.",
+      "scope_and_credit": "Equations 39–41 on PDF pages 27–28 specify this construction. This row is the model definition with its normalization consequences, separate from the exclusion theorem.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "726e6f17d6a2f5b4dca48f283ba3e93479a0371a9fc9ffc572b59d3f14b60560",
+  "repository": "lean4human/L4H-20261227-141143-CAB5-CommonStochasticPushforwardForQutritJointLaw",
+  "reviewer_operation": "site-review-xnlNcKy0iZ5e8sNJ08bcFWHDijsNcyXNAlrcu5-eIyI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source uses two ordered three-valued latent labels and five outputs on each side. The target quantifies the same map twice and every output pair. Expanding the two matrix products gives the ordered double sum of the first stochastic factor, the corresponding latent probability, and the second stochastic factor, with exactly the source transpose convention. Each latent entry is nonnegative, their sum is one, and each column of S sums to one. The source normalization is stated explicitly in the preceding classical setup. Reordering the finite sums makes total output mass equal to the latent mass, and every summand is nonnegative. The pointwise matrix equality is the same finite sum. Zero stochastic coefficients and zero latent weights cause no division or loss of normalization. Different latent labels may map to the same output. The identity embedding of three labels into five and any one-point latent law give admissible inputs, so the stochastic normalization has concrete cases. Only finite distributivity, matrix multiplication and the unit normalization are used. No geometric assumption or quantum measurement is needed for the classical pushforward itself. Equations 39–41 on PDF pages 27–28 specify this construction. This row is the model definition with its normalization consequences, separate from the exclusion theorem.",
+  "source_digest": "3490a0308490af3ba5f537485d7ff3fd793736cb520c83012cc2c8f44713f6ce",
+  "target_id": "proposition"
+}

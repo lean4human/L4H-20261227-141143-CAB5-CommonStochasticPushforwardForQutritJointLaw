@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0ddcf2f4d69973693f66827ca354e3d2a6904b7d9bd3358eb148baa1cff15e16",
-      "source": {
-        "revision": "c5ae49a1cc008dbe8569e618471079261f377531",
-        "path": "README.md",
-        "sha256": "3490a0308490af3ba5f537485d7ff3fd793736cb520c83012cc2c8f44713f6ce",
-        "authors": [
-          "Sumit Rout",
-          "Some Sankar Bhattacharya",
-          "Paweł Horodecki"
-        ],
-        "locator": "Section IV.B.1, Equations 39–41, PDF pages 27–28",
-        "prior_credit": "Source claims, definitions and experimental data are due to Rout, Bhattacharya and Horodecki."
-      },
       "reading": {
         "en": {
           "statement": "For every normalized nonnegative ordered joint law on two three-valued labels and every common five-output column-stochastic map, the source double-sum probabilities agree entrywise with $S \\Lambda S^{\\mathsf T}$ and give a nonnegative joint law of total mass one.",
@@ -37,7 +23,45 @@
           "title": "三能级联合分布的共用随机推前",
           "value": "核验两个相同随机映射给出的完整概率推前。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero entries and nonsymmetric joint laws are included.",
+        "correspondence": {
+          "conclusion": "The entrywise double sum is the joint pushforward and has nonnegative entries and unit mass.",
+          "correspondence": "Matrix multiplication expands to the same sum after changing the sum order. Stochasticity removes both output sums.",
+          "definitions": "Three latent and five observed labels, using the same column-stochastic matrix on each side.",
+          "hypotheses": "The latent law is entrywise nonnegative and normalized to one. Each common map column is nonnegative and normalized to one.",
+          "reviewer": "site-review-xnlNcKy0iZ5e8sNJ08bcFWHDijsNcyXNAlrcu5-eIyI",
+          "scope": "The source defining correspondence and mathematical validity of the resulting output law.",
+          "source_statement": "The common postprocessing model in Equations 39 through 41."
+        },
+        "dependencies": "Equations 39 through 41 and the explicit probability-law normalization on page 25.",
+        "domains": "Real finite matrices, with two ordered three-valued latent labels and two five-valued output labels.",
+        "evidence": {
+          "audit_sha256": "7d3ea90b3349d065d2e61b79d303d166b51b0cee591c3ff15fc14e3c4ab6acb9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "726e6f17d6a2f5b4dca48f283ba3e93479a0371a9fc9ffc572b59d3f14b60560"
+        },
+        "nonvacuity": "A deterministic map and a probability law supported at one latent pair satisfy the premises.",
+        "preparer": "site-publication-c5ae49a1cc008dbe8569e618471079261f377531",
+        "reviewer": "site-review-xnlNcKy0iZ5e8sNJ08bcFWHDijsNcyXNAlrcu5-eIyI",
+        "source_sha256": "3490a0308490af3ba5f537485d7ff3fd793736cb520c83012cc2c8f44713f6ce",
+        "target_digest": "0ddcf2f4d69973693f66827ca354e3d2a6904b7d9bd3358eb148baa1cff15e16"
+      },
+      "source": {
+        "authors": [
+          "Sumit Rout",
+          "Some Sankar Bhattacharya",
+          "Paweł Horodecki"
+        ],
+        "locator": "Section IV.B.1, Equations 39–41, PDF pages 27–28",
+        "path": "README.md",
+        "prior_credit": "Source claims, definitions and experimental data are due to Rout, Bhattacharya and Horodecki.",
+        "revision": "c5ae49a1cc008dbe8569e618471079261f377531",
+        "sha256": "3490a0308490af3ba5f537485d7ff3fd793736cb520c83012cc2c8f44713f6ce"
+      },
+      "state": "ready",
+      "target_digest": "0ddcf2f4d69973693f66827ca354e3d2a6904b7d9bd3358eb148baa1cff15e16"
     }
   }
 }
